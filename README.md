@@ -1,0 +1,1 @@
+Simple Dog and Cat class implementations for in-class demonstration.
